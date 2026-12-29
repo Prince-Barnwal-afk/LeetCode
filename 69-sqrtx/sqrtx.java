@@ -7,8 +7,7 @@ class Solution {
             int mid = low + (high - low) / 2;
             long val = (long)mid * (long) mid;
 
-            if(val == (long) 
-            x) return mid;
+            if(val == (long) x) return mid;
             else if(val < x) low = mid + 1;
             else high = mid - 1;
         }
